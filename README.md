@@ -38,3 +38,15 @@ https://hs.praysys.qzz.io/<Username>.png
 ```
 https://hs.praysys.qzz.io/
 ```
+
+---
+
+# **Other Use Case**
+
+**If You Want To Use This Software With ClassiCube (Yup! That's Work Too!) Delete Other URL (Or Keep Them) And Add Following Skin Sources**
+
+```
+https://cdn.classicube.net/skin/{username}.png
+```
+
+And Now It's Support ClassiCube Skins Too!
