@@ -1,5 +1,6 @@
 # Head Server Configs
 # A Config File For Head Server
+# Please Copy This File And Name It config.toml And Changes Thing You Need And You're Ready!
 
 # Configs For Web Server Where The Web Host On
 # There Are No HTTPs Cert Config Here Please Use Some Reverse Proxy (Like Nginx) For That
@@ -22,6 +23,8 @@ port = 7500
 default = "mojang"
 
 # A List Of Fallback URL Or Service When The Default One Fail
+# Optional: ClassiCube Support You Can Add https://cdn.classicube.net/skin/{username}.png Too!
+# All URL Here Should Return 64x64 Minecraft Skin Like This One https://skinsystem.ely.by/skins/PrayoadMii.png
 fallbacks = [
     "http://skinsystem.ely.by/skins/{username}.png",
     "https://auth.tlauncher.org/skin/fileservice/skins/skin_{username}.png",
@@ -31,8 +34,8 @@ fallbacks = [
 
 # Modify The Output Image Scale
 [output]
-weight = 128
-height = 128
+weight = 64
+height = 64
 
 # Request Configs
 [request]
