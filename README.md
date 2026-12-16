@@ -43,7 +43,7 @@ https://hs.praysys.qzz.io/
 
 # **Other Use Case**
 
-**If You Want To Use This Software With ClassiCube (Yup! That's Work Too!) Delete Other URL (Or Keep Them) And Add Following Skin Sources**
+**If You Want To Use This Software With ClassiCube (Yup! That Work Too!) Delete All Other URL (Or Keep Them) And Add Following Skin Source**
 
 ```
 https://cdn.classicube.net/skin/{username}.png
