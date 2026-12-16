@@ -40,7 +40,7 @@ height = 64
 # Request Configs
 [request]
 # Add Timeout So Skin Lookup Don't Took Too Long
-api_timeouts = 15
+api_timeouts = 5
 
 # Some Skin API Might Need User Agent... This Is Default One
 user_agent = "Head Server"
