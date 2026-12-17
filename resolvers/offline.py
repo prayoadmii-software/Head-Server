@@ -7,6 +7,7 @@ from pathlib import Path
 from prayoadmii_lib import console
 from prayoadmii_lib.configlib import tomlcfg
 
+
 SKIN_LOCATION = [
     "slim/alex",
     "slim/ari",
@@ -28,6 +29,7 @@ SKIN_LOCATION = [
     "wide/zuri",
 ]
 
+
 async def resolve(username: str) -> tuple[bool, Path | None, str]:
     CONFIG = tomlcfg.load("config.toml")
     
@@ -37,11 +39,7 @@ async def resolve(username: str) -> tuple[bool, Path | None, str]:
 
     console.log(f"Getting Offline Mode Skin For {username}")
 
-    digest = bytearray(
-        hashlib.md5(
-            f"OfflinePlayer:{username}".encode("utf-8")
-        ).digest()
-    )
+    digest = bytearray(hashlib.md5(f"OfflinePlayer:{username}".encode("utf-8")).digest())
 
     digest[6] = (digest[6] & 0x0F) | 0x30
     digest[8] = (digest[8] & 0x3F) | 0x80
@@ -54,9 +52,7 @@ async def resolve(username: str) -> tuple[bool, Path | None, str]:
 
     xor_bits = most_sig_bits ^ least_sig_bits
 
-    uuid_hash = (
-        xor_bits ^ ((xor_bits >> 32) & 0xFFFFFFFF)
-    ) & 0xFFFFFFFF
+    uuid_hash = xor_bits ^ ((xor_bits >> 32) & 0xFFFFFFFF) & 0xFFFFFFFF
 
     if uuid_hash & 0x80000000:
         uuid_hash -= 0x100000000

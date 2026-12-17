@@ -5,7 +5,6 @@ import uuid
 import httpx
 
 from pathlib import Path
-
 from prayoadmii_lib import console
 from prayoadmii_lib.configlib import tomlcfg
 

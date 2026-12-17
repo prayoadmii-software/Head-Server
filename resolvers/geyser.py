@@ -3,9 +3,9 @@ import uuid
 import httpx
 
 from pathlib import Path
-
 from prayoadmii_lib import console
 from prayoadmii_lib.configlib import tomlcfg
+
 
 async def resolve(gamertag: str) -> tuple[bool, Path | None, str]:
     CONFIG = tomlcfg.load("config.toml")
